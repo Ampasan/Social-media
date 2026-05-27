@@ -1,11 +1,12 @@
 {
   "expo": {
-    "name": "SocialMedia",
-    "slug": "SocialMedia",
+    "name": "PaceNook",
+    "slug": "pacenook",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "scheme": "myapp",
     "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
@@ -13,9 +14,31 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.pacenook.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Akses kamera dibutuhkan untuk membuat post.",
+        "NSPhotoLibraryUsageDescription": "Akses galeri dibutuhkan untuk memilih foto post.",
+        "NSPhotoLibraryAddUsageDescription": "Akses simpan galeri dibutuhkan untuk menyimpan post.",
+        "NSLocationWhenInUseUsageDescription": "Akses lokasi dibutuhkan untuk menampilkan pengguna terdekat."
+      }
     },
     "android": {
+      "package": "com.pacenook.app",
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "READ_MEDIA_IMAGES",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "POST_NOTIFICATIONS"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyD52kbcU3BL3yAOZxNC_WKeqW7Z7sXYW0Q"
+        }
+      },
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
@@ -24,6 +47,41 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "App ini butuh akses kamera untuk fitur foto"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "App ini butuh akses galeri untuk memilih foto"
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Akses lokasi dibutuhkan untuk menampilkan pengguna terdekat.",
+          "locationAlwaysAndWhenInUsePermission": "Akses lokasi dibutuhkan untuk menampilkan pengguna terdekat."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#ffffff"
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "App ini butuh akses galeri",
+          "savePhotosPermission": "App ini ingin menyimpan foto ke galeri"
+        }
+      ]
+    ]
   }
 }
