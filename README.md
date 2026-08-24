@@ -1,11 +1,5 @@
 # PaceNook
 
-## Informasi Mahasiswa
-
-- Nama : Naufal Rakan Ramadhan
-- NIM : 2410501042
-- Kelas : B
-
 ## Deskripsi Aplikasi
 
 **PaceNook** adalah aplikasi media sosial berbasis React Native (Expo) yang dirancang untuk berbagi foto dan berinteraksi. Aplikasi ini mengintegrasikan manajemen postingan, pemrosesan filter gambar, geolokasi real-time, simulasi chat, serta sistem notifikasi lokal dan deep linking.
